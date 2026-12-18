@@ -1,4 +1,4 @@
-ch = input("donner moi le mots: ")
+ch = input("donnez moi le mots: ")
 p=""
 s=0
 k=""
