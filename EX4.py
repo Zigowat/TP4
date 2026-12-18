@@ -1,4 +1,4 @@
-ch = input('doner moi le mot: ')
+ch = input('donez moi le mot: ')
 v=""
 m=""
 d=""
