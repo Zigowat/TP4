@@ -8,6 +8,6 @@ for i in str(n):
     m=j**s
     s2=s2+m
 if s2==n:
-    print(f"{n} est un Nombres d'Armstrong ")
+    print(f"{n} est un Nombre d'Armstrong ")
 else:
-   print(f"{n} n'est pas un Nombres d'Armstrong ")
+   print(f"{n} n'est pas un Nombre d'Armstrong ")
